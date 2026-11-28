@@ -68,6 +68,16 @@ Git* e impostare:
 
 Ogni push aggiorna il sito; ogni PR ottiene un'anteprima.
 
+### Web Analytics
+
+Dopo aver pubblicato il progetto, nel dashboard Cloudflare aprire
+**Workers & Pages → progetto → Metrics** e selezionare **Enable** sotto
+**Web Analytics**. Cloudflare inserisce automaticamente lo snippet nel deploy
+successivo; non è necessario modificare `index.html` o configurare un token.
+Per la GUI attualmente pubblicata, il sito è
+<https://remove-pdf-bg.pages.dev/>: dopo aver abilitato la metrica, eseguire un
+nuovo deploy di produzione.
+
 ## Vercel
 
 ```bash
