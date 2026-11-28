@@ -82,6 +82,14 @@ dati nella sezione **Web Analytics**.
 
 Procedura verificata sulla [documentazione ufficiale Cloudflare Web Analytics](https://developers.cloudflare.com/web-analytics/get-started/).
 
+## Umami
+
+Lo script Umami Cloud è stato aggiunto al `<head>` di `ts-angular/src/index.html`
+con il website ID fornito e pubblicato nel deploy di produzione del
+28 novembre 2026. Cloudflare Web Analytics resta attivo; ogni visita viene
+quindi inviata separatamente a entrambi i servizi. I conteggi nei due dashboard
+possono differire per modalità di conteggio o blocchi degli script.
+
 ## Privacy e verifiche prima dell'attivazione
 
 - Definire quali metriche servono e raccogliere solo i dati strettamente
